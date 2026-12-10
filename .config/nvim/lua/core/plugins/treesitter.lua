@@ -1,7 +1,6 @@
 return {
   "nvim-treesitter/nvim-treesitter",
   branch = "main",
-  event = { "BufReadPre", "BufNewFile" },
   config = function()
     require("nvim-treesitter").install({
       "bash",
